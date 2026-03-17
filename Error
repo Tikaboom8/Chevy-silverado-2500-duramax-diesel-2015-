@@ -1,0 +1,24 @@
+VEHICLE DIAGNOSTIC REPORT
+Date: March 17, 2026
+Vehicle: 2015 Chevrolet Silverado 3500 HD
+Engine: 6.6L V8 Duramax (LML)
+Diagnostic Tool: Launch X431 Professional
+1. FAULT CODES PRESENT
+• P2203: NOx Sensor 1 Circuit High Voltage (Bank 1)
+• Status: Active / Current
+2. LIVE DATA LOG (OPERATING TEMP)
+The following readings were taken after the Exhaust Gas Temperature (EGT) reached 258°F to ensure the system exited "Dew Point" protection.
+• EGT Sensor 1: 258°F (System Active)
+• NOx Sensor 1 (Inlet): 3,427 ppm [FAILED - PEGGED HIGH]
+• NOx Sensor 2 (Outlet): 2,850 ppm [OUT OF SPECIFICATION]
+TECHNICIAN ANALYSIS:
+At idle, a healthy Duramax engine typically produces NOx levels between 100-400 ppm at the inlet and near 0-50 ppm at the outlet. The recorded value of 3,427 ppm on Sensor 1 is a "Default High" value triggered by an internal electrical short in the sensor's control module. Furthermore, Sensor 2 is reporting a non-rational value of 2,850 ppm, confirming that both sensors have suffered internal failure and are no longer providing accurate data to the ECM.
+3. SERVICE RECOMMENDATIONS
+• Component Replacement: Replace NOx Sensor 1 (Position 1) and NOx Sensor 2 (Position 2). Due to the age of the vehicle and the failure of both sensors to report rational data, replacing the pair is required to restore SCR efficiency.
+• Software Procedure: Perform "NOx Sensor Learn / Reset" using the diagnostic scan tool to calibrate the new modules to the Engine Control Module (ECM).
+• Verification: Conduct a forced DPF Regeneration or a 20-minute highway drive cycle to confirm the SCR system is effectively reducing NOx emissions.
+4. PARTS DATA
+• NOx Sensor 1 (Inlet): GM Part #12669594
+• NOx Sensor 2 (Outlet): GM Part #12669595
+Status: Pending Customer Approval
+Technician: __________________________
